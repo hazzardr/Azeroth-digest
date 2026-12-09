@@ -39,6 +39,8 @@ Notable changes to azeroth-digest. The format follows
 
 ### Fixed
 
+- Built with Go 1.27.5, which has security fixes to `net/http`, `mime`,
+  `mime/multipart` and `encoding/json`.
 - Builds with golang.org/x/net v0.63.0 and golang.org/x/crypto v0.59.0,
   past [GO-2026-6860](https://pkg.go.dev/vuln/GO-2026-6860),
   [GO-2026-6866](https://pkg.go.dev/vuln/GO-2026-6866) and
